@@ -31,7 +31,7 @@ latest_posts:
 <section class="home-music">
   <div class="home-section-heading">
     <p class="home-eyebrow">LISTEN</p>
-    <p>👇A favorite song from my favorite band!👇<\p>
+👇A FAVORITE SONG FROM MY FAVORITE BAND!👇
   </div>
   <div class="home-music-player">
     <iframe
@@ -49,7 +49,6 @@ latest_posts:
     <a class="home-button home-button-primary" href="{{ '/assets/pdf/cv.pdf' | relative_url }}">View CV <span aria-hidden="true">↗</span></a>
     <a class="home-button" href="{{ '/projects/' | relative_url }}">Explore projects <span aria-hidden="true">↗</span></a>
   </div>
-</div>
 
 <div class="home-section-heading">
   <p class="home-eyebrow">EXPLORE</p>

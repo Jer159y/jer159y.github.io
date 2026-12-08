@@ -46,7 +46,7 @@ latest_posts:
 </section>
 
   <div class="home-actions">
-    <a class="home-button home-button-primary" href="{{ '/cv/' | relative_url }}">View CV <span aria-hidden="true">↗</span></a>
+    <a class="home-button home-button-primary" href="{{ '/assets/pdf/cv.pdf' | relative_url }}">View CV <span aria-hidden="true">↗</span></a>
     <a class="home-button" href="{{ '/projects/' | relative_url }}">Explore projects <span aria-hidden="true">↗</span></a>
   </div>
 </div>

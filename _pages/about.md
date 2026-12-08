@@ -28,16 +28,11 @@ latest_posts:
   <h2>Understanding trust in networked model ensembles</h2>
   <p>I am an integrated M.S.–Ph.D. student in Mathematical Sciences at UNIST. I am interested in ensembles of sequential models for time-series data as they move and interact in ad hoc networks.</p>
   <p>I want to understand how confidently each model can rely on information from the others, and what useful insights their interactions can reveal. My goal is to use a dynamical-systems perspective to explain these processes mathematically and develop methods that are both useful in practice and interpretable.</p>
-  <div class="home-actions">
-    <a class="home-button home-button-primary" href="{{ '/cv/' | relative_url }}">View CV <span aria-hidden="true">↗</span></a>
-    <a class="home-button" href="{{ '/projects/' | relative_url }}">Explore projects <span aria-hidden="true">↗</span></a>
-  </div>
-  <section class="home-music">
+<section class="home-music">
   <div class="home-section-heading">
     <p class="home-eyebrow">LISTEN</p>
-    👇A favorite song from my favorite band!👇
+    <p>👇A favorite song from my favorite band!👇<\p>
   </div>
-  <p>극동아시아타이거즈 — 비냄새 (Petrichor)</p>
   <div class="home-music-player">
     <iframe
       src="https://www.youtube-nocookie.com/embed/I_PntcnBWHw"
@@ -49,6 +44,11 @@ latest_posts:
     ></iframe>
   </div>
 </section>
+
+  <div class="home-actions">
+    <a class="home-button home-button-primary" href="{{ '/cv/' | relative_url }}">View CV <span aria-hidden="true">↗</span></a>
+    <a class="home-button" href="{{ '/projects/' | relative_url }}">Explore projects <span aria-hidden="true">↗</span></a>
+  </div>
 </div>
 
 <div class="home-section-heading">

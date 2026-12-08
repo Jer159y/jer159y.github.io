@@ -25,13 +25,30 @@ latest_posts:
 
 <div class="home-intro">
   <p class="home-eyebrow">SOOBIN CHOI / UNIST</p>
-  <h2>Keeping long-horizon predictions dynamically honest.</h2>
-  <p>I am an integrated M.S.–Ph.D. student in Mathematical Sciences at UNIST, working on computational dynamics under uncertainty. My current research looks at reservoir computing ensembles for nonlinear systems: how individual members fail during long autonomous rollouts, how they can recover, and how to evaluate predictions by the variability, scales, and statistics they preserve rather than by pointwise error alone.</p>
-  <p>Looking ahead, I want to connect these methods to ocean and deep-ocean observation, where measurements are sparse, noisy, and irregular in time, and to uncertainty-aware adaptive sampling.</p>
+  <h2>Understanding trust in networked model ensembles</h2>
+  <p>I am an integrated M.S.–Ph.D. student in Mathematical Sciences at UNIST. I am interested in ensembles of sequential models for time-series data as they move and interact in ad hoc networks.</p>
+  <p>I want to understand how confidently each model can rely on information from the others, and what useful insights their interactions can reveal. My goal is to use a dynamical-systems perspective to explain these processes mathematically and develop methods that are both useful in practice and interpretable.</p>
   <div class="home-actions">
     <a class="home-button home-button-primary" href="{{ '/cv/' | relative_url }}">View CV <span aria-hidden="true">↗</span></a>
     <a class="home-button" href="{{ '/projects/' | relative_url }}">Explore projects <span aria-hidden="true">↗</span></a>
   </div>
+  <section class="home-music">
+  <div class="home-section-heading">
+    <p class="home-eyebrow">LISTEN</p>
+    👇A favorite song from my favorite band!👇
+  </div>
+  <p>극동아시아타이거즈 — 비냄새 (Petrichor)</p>
+  <div class="home-music-player">
+    <iframe
+      src="https://www.youtube-nocookie.com/embed/I_PntcnBWHw"
+      title="극동아시아타이거즈 - 비냄새 (Petrichor)"
+      loading="lazy"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen
+    ></iframe>
+  </div>
+</section>
 </div>
 
 <div class="home-section-heading">

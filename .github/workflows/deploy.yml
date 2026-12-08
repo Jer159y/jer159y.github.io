@@ -12,9 +12,13 @@ on:
       - "**.bib"
       - "**.html"
       - "**.js"
+      - "**.mjs"
       - "**.liquid"
       - "**/*.md"
       - "**.yml"
+      - "_data/cv.yml"
+      - "package.json"
+      - "package-lock.json"
       - "Gemfile"
       - "Gemfile.lock"
       - "!.github/workflows/axe.yml"
@@ -41,9 +45,13 @@ on:
       - "**.bib"
       - "**.html"
       - "**.js"
+      - "**.mjs"
       - "**.liquid"
       - "**/*.md"
       - "**.yml"
+      - "_data/cv.yml"
+      - "package.json"
+      - "package-lock.json"
       - "Gemfile"
       - "Gemfile.lock"
       - "!.github/workflows/axe.yml"
@@ -81,6 +89,15 @@ jobs:
         with:
           python-version: "3.13"
           cache: "pip" # caching pip dependencies
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+      - name: Install PDF generation dependencies
+        run: |
+          npm ci
+          npx playwright install --with-deps chromium
       - name: Update _config.yml ⚙️
         uses: fjogeleit/yaml-update-action@main
         with:
@@ -98,6 +115,19 @@ jobs:
         run: |
           npm install -g purgecss
           purgecss -c purgecss.config.js
+      - name: Generate printable CV PDF
+        run: |
+          python3 -m http.server 4173 --directory _site > /tmp/cv-http.log 2>&1 &
+          server_pid=$!
+          trap 'kill "$server_pid"' EXIT
+          for attempt in $(seq 1 30); do
+            if curl --silent --fail http://127.0.0.1:4173/cv/ > /dev/null; then
+              break
+            fi
+            sleep 1
+          done
+          curl --silent --fail http://127.0.0.1:4173/cv/ > /dev/null
+          npm run generate:cv
       - name: Deploy 🚀
         if: github.event_name != 'pull_request'
         uses: JamesIves/github-pages-deploy-action@v4

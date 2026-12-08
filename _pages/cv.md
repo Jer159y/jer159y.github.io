@@ -4,5 +4,7 @@ permalink: /cv/
 title: cv
 nav: true
 nav_order: 1
-description: Education, research interests, and contact information.
+cv_heading: Soobin Choi
+cv_pdf: cv.pdf
+description: Curriculum Vitae · Mathematical Sciences, UNIST
 ---

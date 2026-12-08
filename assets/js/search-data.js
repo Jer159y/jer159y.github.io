@@ -11,7 +11,7 @@ ninja.data = [{
     },
   },{id: "nav-cv",
           title: "cv",
-          description: "Education, research interests, and contact information.",
+          description: "Curriculum Vitae · Mathematical Sciences, UNIST",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";

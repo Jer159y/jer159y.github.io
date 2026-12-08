@@ -26,8 +26,8 @@ latest_posts:
 <div class="home-intro">
   <p class="home-eyebrow">SOOBIN CHOI / UNIST</p>
   <h2>Understanding trust in networked model ensembles</h2>
-  <p>I am an integrated M.S.–Ph.D. student in Mathematical Sciences at UNIST. I am interested in ensembles of sequential models for time-series data as they move and interact in ad hoc networks.</p>
-  <p>I want to understand how confidently each model can rely on information from the others, and what useful insights their interactions can reveal. My goal is to use a dynamical-systems perspective to explain these processes mathematically and develop methods that are both useful in practice and interpretable.</p>
+<p>I am an integrated M.S.–Ph.D. student in Mathematical Sciences at UNIST, working on computational dynamics under uncertainty. With a background in reservoir-computing ensembles for nonlinear systems, I am interested in how models behave over long autonomous rollouts and how their predictions can be evaluated beyond pointwise error.</p>
+<p>More recently, I have become particularly interested in ensembles of sequential models for time-series data operating in ad hoc networks: how reliably they can draw on information from one another, and what useful insights their interactions can reveal. My goal is to explain these processes mathematically through a dynamical-systems perspective and develop methods that are both useful in practice and interpretable. Looking ahead, I hope to connect these ideas to ocean and deep-ocean observation, where measurements are sparse, noisy, and irregular.</p>
 <section class="home-music">
   <div class="home-section-heading">
     <p class="home-eyebrow">LISTEN</p>

@@ -28,6 +28,7 @@ latest_posts:
   <h2>Understanding trust in networked model ensembles</h2>
 <p>I am an integrated M.S.–Ph.D. student in Mathematical Sciences at UNIST, working on computational dynamics under uncertainty. With a background in reservoir-computing ensembles for nonlinear systems, I am interested in how models behave over long autonomous rollouts and how their predictions can be evaluated beyond pointwise error.</p>
 <p>More recently, I have become particularly interested in ensembles of sequential models for time-series data operating in ad hoc networks: how reliably they can draw on information from one another, and what useful insights their interactions can reveal. My goal is to explain these processes mathematically through a dynamical-systems perspective and develop methods that are both useful in practice and interpretable. Looking ahead, I hope to connect these ideas to ocean and deep-ocean observation, where measurements are sparse, noisy, and irregular.</p>
+  
 <section class="home-music">
   <div class="home-section-heading">
     <p class="home-eyebrow">LISTEN</p>
@@ -49,6 +50,8 @@ latest_posts:
     <a class="home-button home-button-primary" href="{{ '/assets/pdf/cv.pdf' | relative_url }}">View CV <span aria-hidden="true">↗</span></a>
     <a class="home-button" href="{{ '/projects/' | relative_url }}">Explore projects <span aria-hidden="true">↗</span></a>
   </div>
+</div>
+
 
 <div class="home-section-heading">
   <p class="home-eyebrow">EXPLORE</p>

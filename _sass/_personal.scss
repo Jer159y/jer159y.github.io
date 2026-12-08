@@ -80,7 +80,7 @@
 
 .home-music-player {
   aspect-ratio: 16 / 9;
-  max-width: 48rem;
+  width: min(48rem, calc(100vw - 2rem));
 
   iframe {
     border: 0;

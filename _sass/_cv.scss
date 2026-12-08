@@ -150,6 +150,102 @@ td.list-group-link {
   padding-left: 0.5rem;
 }
 
+@media print {
+  @page {
+    size: A4;
+  }
+
+  html,
+  body {
+    background: #fff !important;
+    color: #171717 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  body.fixed-top-nav {
+    padding-top: 0 !important;
+  }
+
+  #navbar,
+  footer {
+    display: none !important;
+  }
+
+  .container {
+    margin: 0 !important;
+    max-width: none !important;
+    padding: 0 !important;
+    width: 100% !important;
+  }
+
+  .post {
+    margin: 0 !important;
+  }
+
+  .post-header {
+    margin: 0 0 8mm !important;
+  }
+
+  .post-title,
+  .post-description,
+  .cv .card,
+  .cv .card-title,
+  .cv .card * {
+    color: #171717 !important;
+  }
+
+  .post-title a {
+    display: none !important;
+  }
+
+  .cv {
+    margin-bottom: 0 !important;
+  }
+
+  .cv .card {
+    background: #fff !important;
+    border: 0 !important;
+    border-top: 1px solid #bbb !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    break-inside: avoid-page;
+    margin: 0 0 4mm !important;
+    padding: 3mm 0 !important;
+  }
+
+  .cv .card-title {
+    font-size: 12pt;
+    margin-bottom: 2mm;
+  }
+
+  .cv .list-group-item {
+    background: #fff !important;
+    border: 0 !important;
+    padding: 2mm 0 !important;
+  }
+
+  .cv .badge {
+    background: #eee !important;
+    border: 1px solid #bbb;
+    color: #171717 !important;
+  }
+
+  .cv a {
+    color: #171717 !important;
+    text-decoration: none !important;
+  }
+
+  .cv li,
+  .cv tr {
+    break-inside: avoid-page;
+  }
+
+  a.anchor {
+    display: none !important;
+  }
+}
+
 /*****************************
  * CV TOC styles
  *****************************/

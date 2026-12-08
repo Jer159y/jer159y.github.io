@@ -33,6 +33,7 @@ latest_posts:
     <a class="home-button home-button-primary" href="{{ '/assets/pdf/cv.pdf' | relative_url }}">View CV <span aria-hidden="true">↗</span></a>
     <a class="home-button" href="{{ '/projects/' | relative_url }}">Explore projects <span aria-hidden="true">↗</span></a>
   </div>
+</div>
 
 <section class="home-music">
   <div class="home-section-heading">
@@ -50,7 +51,6 @@ latest_posts:
     ></iframe>
   </div>
 </section>
-</div>
 
 <div class="home-section-heading">
   <p class="home-eyebrow">EXPLORE</p>
